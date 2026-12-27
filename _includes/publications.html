@@ -5,7 +5,7 @@
   <div class="research-work">
     <h4>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h4>
     {% if p.authors %}<p class="work-muted">({{ p.authors }})</p>{% endif %}
-    {% if p.venue or p.tag %}<p class="work-venue">{% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.tag %} <span class="work-tag">{{ p.tag }}</span>{% endif %}</p>{% endif %}
+    {% if p.venue or p.tag %}<p class="work-venue">{% if p.venue %}<em>{{ p.venue }}</em>{% endif %}{% if p.tag %} ({{ p.tag }}){% endif %}</p>{% endif %}
     {% if p.abstract %}
     <div class="work-abstract"><button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="{{ abs_id }}"><span class="abstract-arrow" aria-hidden="true">&#x25B6;&#xFE0E;</span> Abstract</button>
       <p class="work-abstract-text" id="{{ abs_id }}" hidden>{{ p.abstract | strip }}</p></div>

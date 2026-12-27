@@ -1,6 +1,6 @@
 # Publications grouped into sections.
 # Paper fields: title, url (optional), authors (co-authors, optional),
-# venue (optional), tag (optional; small label after the venue), abstract (optional; adds the "Abstract" toggle),
+# venue (optional), tag (optional; shown in parentheses after the venue), abstract (optional; adds the "Abstract" toggle),
 # links (optional list of {name, url}).
 
 - section: Working Projects
