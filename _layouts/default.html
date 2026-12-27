@@ -29,7 +29,6 @@
         {% if site.photo %}
           <img class="profile" src="{{ site.photo | relative_url }}" alt="Photo of {{ site.title }}">
         {% endif %}
-        <p>{{ site.description }}</p>
         <hr>
         {% for link in site.data.links %}
           {% if link.items %}
