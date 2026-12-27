@@ -1,0 +1,19 @@
+# Short CV shown in the CV window. Keep in sync with the PDFs in /cv.
+- section: Education
+  rows:
+    - when: 2026–
+      what: Master's in Economics, Institut Polytechnique de Paris (École Polytechnique, ENSAE, HEC Paris)
+    - when: 2021–2025
+      what: Bachelor's in International Economics, Foreign Trade University, Hanoi (Highest Distinction)
+- section: Research experience
+  rows:
+    - when: 2024–
+      what: Research Assistant to Profs. Quoc-Anh Do (Monash) and Kieu-Trang Nguyen (Melbourne)
+    - when: 2024–2026
+      what: Research Assistant, Development and Policies Research Center (DEPOCEN), Hanoi
+    - when: 2023–2024
+      what: Research & Teaching Assistant to Prof. Do Ngoc Kien, Impact Evaluation, Foreign Trade University
+- section: Other experience
+  rows:
+    - when: Jul–Dec 2024
+      what: Research Consultant (remote), WorldQuant Vietnam

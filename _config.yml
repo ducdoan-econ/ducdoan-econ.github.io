@@ -1,6 +1,6 @@
 title: Duc Doan
 description: Master's Student in Economics, Institut Polytechnique de Paris
-# Sidebar photo (source image kept in _source/, which Jekyll does not publish)
+# Home-page photo (source image kept in _source/, which Jekyll does not publish)
 photo: /images/profile.jpg
 
 # Link previews (Open Graph / Twitter cards via jekyll-seo-tag)
@@ -14,9 +14,7 @@ defaults:
       twitter:
         card: summary  # small square preview; the default large card would crop the portrait
 
-remote_theme: pages-themes/minimal@v0.2.0
 plugins:
-  - jekyll-remote-theme
   - jekyll-seo-tag
 
 exclude:

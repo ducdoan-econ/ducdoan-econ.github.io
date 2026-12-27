@@ -1,0 +1,8 @@
+<p class="btn-row">{% for l in site.data.links %}<a class="btn" href="{{ l.url | relative_url }}" target="_blank" rel="noopener">{{ l.title }}</a>{% endfor %}</p>
+{% for s in site.data.cv %}
+<h3 class="section-title">{{ s.section }}</h3>
+<dl class="cv-table">
+  {% for r in s.rows %}<dt>{{ r.when }}</dt><dd>{{ r.what }}</dd>
+  {% endfor %}
+</dl>
+{% endfor %}

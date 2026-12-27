@@ -1,16 +1,5 @@
-# Sidebar lines under the photo. Set external: true to open in a new tab.
-# A line with `items` renders as "Title: item1<sep>item2" (sep defaults to " | ").
-- title: CV
-  sep: ", "
-  items:
-    - title: English
-      url: /cv/DOAN_CV.pdf
-      external: true
-    - title: Français
-      url: /cv/DOAN_CV_FR.pdf
-      external: true
-- title: Join the young Vietnamese economists network
-  items:
-    - title: syve-econ.github.io
-      url: https://syve-econ.github.io/
-      external: true
+# CV files, shown as buttons in the CV window.
+- title: English (PDF)
+  url: /cv/DOAN_CV.pdf
+- title: Français (PDF)
+  url: /cv/DOAN_CV_FR.pdf

@@ -1,0 +1,10 @@
+# Desktop icons and taskbar buttons. `icon` picks the drawing in _includes/icon.html.
+- title: about.txt
+  url: /#top
+  icon: text
+- title: research
+  url: /#research
+  icon: folder
+- title: CV
+  url: /#cv
+  icon: cv
