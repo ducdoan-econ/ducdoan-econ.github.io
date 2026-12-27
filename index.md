@@ -2,6 +2,11 @@
 layout: default
 ---
 
+<blockquote class="epigraph">
+  <p>“I know that I know nothing.”</p>
+  <p class="epigraph-source">— Socrates</p>
+</blockquote>
+
 ## Welcome to my website!
 
 I am a Master's student in Economics at
