@@ -280,6 +280,7 @@ $down: cubic-bezier(0.32, 0, 0.67, 0);
   background: var(--chrome);
   nav { display: flex; flex: 1; gap: 4px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
   .btn { padding: 5px 10px 4px; font-size: 18px; }
+  .start { padding-block: 4px 3px; font-size: 20px; font-weight: bold; }
 }
 .start {
   display: flex;
