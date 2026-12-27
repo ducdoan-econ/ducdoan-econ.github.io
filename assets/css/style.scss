@@ -107,6 +107,7 @@ header hr { margin: 12px 0; }
 section hr { margin: 20px 0; }
 header p.contactinfo { margin: 0 0 6px; }
 header p.contactinfo.multi a { white-space: nowrap; }
+header p.contactinfo.note { margin-top: -4px; font-size: 0.85em; opacity: 0.8; }
 header img.profile {
   display: block;
   width: 100%;
