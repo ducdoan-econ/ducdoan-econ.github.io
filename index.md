@@ -1,7 +1,5 @@
 ---
 layout: default
-# Same as site.title, so the tab shows just the name, not "name | description"
-title: Duc Doan
 ---
 
 <blockquote class="epigraph">
