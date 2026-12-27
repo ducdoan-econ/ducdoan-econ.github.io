@@ -11,6 +11,9 @@ I am a Master's student in Economics at
 [Institut Polytechnique de Paris](https://www.ip-paris.fr/) (École Polytechnique, ENSAE, HEC Paris).
 I work in applied economics, including political economy, labor, education, and development economics.
 
+**I am looking for a 6-month research internship starting in March 2027**, in France or elsewhere in Europe:
+academic research assistance, economic consulting, or market and risk analysis.
+
 From 2024 to 2026, I worked as research assistant to Profs.
 [Quoc-Anh Do](https://quocanhdo.github.io/) (Monash) and
 [Kieu-Trang Nguyen](https://sites.google.com/view/kieutrangnguyen/home) (Melbourne)
