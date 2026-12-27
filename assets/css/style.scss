@@ -116,7 +116,13 @@ header img.profile {
 }
 
 /* ---- Home-page epigraph ---- */
-blockquote.epigraph { margin: 0 0 24px; border-left-color: var(--rule); }
+blockquote.epigraph {
+  margin: 0 0 24px;
+  padding: 0 20px 0 0;
+  border-left: 0;
+  border-right: 1px solid var(--rule);
+  text-align: right;
+}
 blockquote.epigraph p { margin: 0; }
 blockquote.epigraph .epigraph-source { margin-top: 4px; font-style: normal; font-size: 0.9em; opacity: 0.75; }
 
