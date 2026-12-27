@@ -7,7 +7,17 @@
   id: working-projects
   papers:
     - title: Subjective Expectations about Labor Market Outcomes and Economic Behavior
-      authors: supervised by <a href="https://sites.google.com/site/arneuhlendorff/">Prof. Arne Uhlendorff</a>
+      authors: supervised by <a href="https://sites.google.com/site/arneuhlendorff/">Prof. Arne Uhlendorff</a> (CREST)
+      abstract: >
+        Expectations about future employment and earnings shape many economic decisions. This project studies
+        how individuals perceive labor market risks and opportunities, and how these perceptions relate to
+        their behavior. First, it assesses the predictive power of subjective expectations: do workers who
+        report a higher probability of losing their job actually face a higher risk of job loss, and do
+        expected earnings predict realized earnings growth? Second, it examines how perceived employment and
+        earnings risks relate to job search, consumption, and saving. Throughout, the focus is on
+        heterogeneity across individuals and over time. The analysis uses longitudinal survey data on
+        expectations and realized outcomes, such as the U.S. Survey of Consumer Expectations or comparable
+        European surveys.
 
 - section: Pre-doctoral Publications
   id: publications
