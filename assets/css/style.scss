@@ -128,27 +128,60 @@ a:hover { text-decoration-thickness: 2px; }
   > :last-child { margin-bottom: 0; }
 }
 
-/* ---- Pixel graduate running along the top of the quote window ---- */
-#quote { position: relative; margin-top: 28px; } // headroom for the hop
+/* ---- Pixel scene on top of the quote window: jump, jump, crash, fall ---- */
+$loop: 7s; // one round; all keyframes below share this clock, he crashes at 43%
+$up: cubic-bezier(0.33, 1, 0.68, 1);
+$down: cubic-bezier(0.32, 0, 0.67, 0);
+#quote { position: relative; margin-top: 44px; } // headroom for the jumps
+.game {
+  position: absolute;
+  inset: auto 0 calc(100% + 2px); // stand on the window border
+  height: 48px;
+  &:hover * { animation-play-state: paused; }
+}
+.books {
+  position: absolute;
+  bottom: 0;
+  left: 24%;
+  width: 27px; // every art pixel is 3 x 3 px
+  & + & { left: 52%; }
+  & + & + & { left: 84%; transform-origin: 100% 100%; animation: wobble $loop linear infinite; }
+}
 .runner {
   position: absolute;
-  bottom: calc(100% + 2px); // stand on the window border
+  bottom: 0;
   left: 0;
-  width: 42px; // 14 x 16 pixels, drawn at 3x
+  z-index: 1;
+  width: 42px;
   height: 48px;
-  animation: run 14s linear infinite;
-  svg { display: block; width: 100%; height: 100%; animation: turn 14s linear infinite, hop 7s linear infinite; }
-  g { animation: legs 0.32s step-end infinite; }
-  .step { animation-delay: -0.16s; }
-  &:hover, &:hover * { animation-play-state: paused; }
+  pointer-events: none;
+  animation: run $loop linear infinite;
+  svg { display: block; width: 100%; height: 100%; animation: hop $loop linear infinite; }
+  .stride, .step { animation: legs 0.24s step-end infinite; }
+  .step { animation-delay: -0.12s; }
+  .ground { animation: ground $loop step-end infinite; }
+  .air { opacity: 0; animation: air $loop step-end infinite; }
+  .alive { animation: alive $loop step-end infinite; }
+  .dead { opacity: 0; animation: dead $loop step-end infinite; }
 }
-@keyframes run { 50% { left: calc(100% - 42px); } }
-@keyframes turn { 0%, 49.99% { scale: 1 1; } 50%, 100% { scale: -1 1; } }
-@keyframes hop { 0%, 44%, 54%, 100% { translate: 0 0; } 47%, 51% { translate: 0 -12px; } 49% { translate: 0 -15px; } }
+@keyframes run { 0% { left: 0; } 43%, 100% { left: 71%; } }
+@keyframes hop {
+  0%, 6%, 20.5%, 23%, 37.5%, 39% { translate: 0 0; animation-timing-function: $up; }
+  13.25%, 30.25% { translate: 0 -30px; animation-timing-function: $down; }
+  43%, 51% { translate: 0 -12px; animation-timing-function: $up; }
+  56% { translate: 0 -33px; opacity: 1; animation-timing-function: $down; }
+  66% { translate: 0 120px; opacity: 1; }
+  69%, 99.9% { translate: 0 165px; opacity: 0; }
+}
+@keyframes ground { 0%, 20.5%, 37.5% { opacity: 1; } 6%, 23%, 39% { opacity: 0; } }
+@keyframes air { 0%, 20.5%, 37.5% { opacity: 0; } 6%, 23%, 39% { opacity: 1; } }
+@keyframes alive { 0% { opacity: 1; } 43%, 100% { opacity: 0; } }
+@keyframes dead { 0% { opacity: 0; } 43%, 100% { opacity: 1; } }
 @keyframes legs { 0% { visibility: visible; } 50% { visibility: hidden; } }
+@keyframes wobble { 0%, 43%, 52%, 100% { rotate: 0deg; } 45% { rotate: 6deg; } 48% { rotate: -2deg; } 50% { rotate: 1deg; } }
 @media (prefers-reduced-motion: reduce) {
-  .runner, .runner * { animation: none; }
-  .runner .step { visibility: hidden; }
+  .game * { animation: none !important; }
+  .runner .stride { visibility: hidden; }
 }
 
 /* ---- About ---- */
@@ -265,7 +298,7 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 720px) {
   .desktop { grid-template-columns: minmax(0, 1fr); padding: 20px 16px; }
   .icons, .clock { display: none; }
-  #quote { margin-top: 48px; }
+  #quote { margin-top: 64px; }
   .pane { padding: 16px; }
   .about { grid-template-columns: minmax(0, 1fr); }
   .photo { width: 120px; }
