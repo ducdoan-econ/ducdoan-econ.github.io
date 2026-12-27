@@ -35,7 +35,6 @@
           <p class="contactinfo multi">{{ link.title }}: {% for item in link.items %}{% include link.html link=item %}{% unless forloop.last %}{{ link.sep | default: ' | ' }}{% endunless %}{% endfor %}</p>
           {% else %}
           <p class="contactinfo">{% include link.html link=link %}</p>
-          {% if link.note %}<p class="contactinfo note">{{ link.note }}{% if link.note_link %} {% include link.html link=link.note_link %}{% endif %}.</p>{% endif %}
           {% endif %}
         {% endfor %}
       </header>

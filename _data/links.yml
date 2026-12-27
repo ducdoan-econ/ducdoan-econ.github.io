@@ -9,12 +9,8 @@
     - title: Français
       url: /cv/DOAN_CV_FR.pdf
       external: true
-- title: The Society of Young Vietnamese Economists
-  url: https://syve-econ.github.io/
-  external: true
-  # Optional smaller line under a link: note text, then a linked word
-  note: Book a slot to present your paper at SYVE
-  note_link:
-    title: here
-    url: https://calendar.app.google/Cz9LrpB9NWs6o84K7
-    external: true
+- title: Join the young Vietnamese economists network
+  items:
+    - title: syve-econ.github.io
+      url: https://syve-econ.github.io/
+      external: true
