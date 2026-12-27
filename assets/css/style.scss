@@ -190,12 +190,12 @@ $down: cubic-bezier(0.32, 0, 0.67, 0);
   grid-template-columns: 140px minmax(0, 1fr);
   gap: 24px;
   align-items: start;
-  h1 { margin: 0 0 4px; color: var(--accent); font: 44px/1 $pixel; }
+  h1 { margin: 0 0 12px; color: var(--accent); font: 44px/1 $pixel; }
   p { margin: 0 0 16px; }
   p:last-child { margin-bottom: 0; }
 }
 .photo { @include sunken; display: block; width: 140px; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
-.role, .meta { color: var(--muted); }
+.meta { color: var(--muted); }
 .epigraph p { margin: 0; }
 .epigraph .meta { text-align: right; }
 

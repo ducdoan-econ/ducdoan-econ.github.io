@@ -17,7 +17,6 @@ epigraph:
 <div markdown="1">
 
 <h1>{{ site.title }}</h1>
-<p class="role">Master's Student in Economics, <a href="https://www.ip-paris.fr/">Institut Polytechnique de Paris</a></p>
 
 I am a Master's student in Economics at
 [Institut Polytechnique de Paris](https://www.ip-paris.fr/) (École Polytechnique, ENSAE, HEC Paris).
