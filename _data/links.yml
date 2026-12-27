@@ -1,6 +1,6 @@
 # Sidebar lines under the photo. Set external: true to open in a new tab.
 # A line with `items` renders as "Title: item1<sep>item2" (sep defaults to " | ").
-- title: Curriculum Vitae
+- title: CV
   sep: ", "
   items:
     - title: English
