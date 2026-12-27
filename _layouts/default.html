@@ -127,5 +127,6 @@
         setTimeout(tick, 15000);
       })();
     </script>
+    {% if page.epigraph %}<script src="{{ "/assets/js/game.js?v=" | append: site.github.build_revision | relative_url }}"></script>{% endif %}
   </body>
 </html>
