@@ -73,7 +73,7 @@
           </div>
         </section>
         {% endif %}
-        <p class="credit">Design inspired by <a href="https://davidngu.com/" target="_blank" rel="noopener">davidngu.com</a></p>
+        <p class="credit credit-page">Design inspired by <a href="https://davidngu.com/" target="_blank" rel="noopener">davidngu.com</a></p>
       </main>
     </div>
     <footer class="taskbar">
@@ -83,6 +83,7 @@
         <a class="btn" href="{{ item.url | relative_url }}"{% if item.url == page.url or page.url == "/" and item.url == "/#top" %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
+      <p class="credit">Design inspired by <a href="https://davidngu.com/" target="_blank" rel="noopener">davidngu.com</a></p>
       <button type="button" class="btn theme-toggle">
         <span class="to-light"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 5h6v6H5zM7 0h2v3H7zM7 13h2v3H7zM0 7h3v2H0zM13 7h3v2h-3zM2 2h2v2H2zM12 2h2v2h-2zM2 12h2v2H2zM12 12h2v2h-2z" fill="currentColor"/></svg><b>Light mode</b></span>
         <span class="to-dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1h4v2H8v2H6v5h2v2h5v-2h2v2h-2v2h-2v1H6v-1H4v-2H2V5h2V3h2z" fill="currentColor"/></svg><b>Dark mode</b></span>

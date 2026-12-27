@@ -245,7 +245,10 @@ $down: cubic-bezier(0.32, 0, 0.67, 0);
   dd { margin: 0; }
 }
 
-.credit { margin: 0; color: var(--muted); font-size: 14px; text-align: center; }
+// Design credit: in the taskbar, or below the last window on small screens
+.credit { margin: 0; color: var(--ink); font-size: 14px; text-align: center; white-space: nowrap; }
+.taskbar .credit { padding: 0 6px; }
+.credit-page { display: none; }
 
 /* ---- Buttons ---- */
 .btn {
@@ -295,6 +298,10 @@ $down: cubic-bezier(0.32, 0, 0.67, 0);
 .clock { padding: 5px 10px; border: 1px solid var(--rule); font: 18px/1 $pixel; white-space: nowrap; }
 
 /* ---- Small screens and print ---- */
+@media (max-width: 860px) {
+  .taskbar .credit { display: none; }
+  .credit-page { display: block; }
+}
 @media (max-width: 720px) {
   .desktop { grid-template-columns: minmax(0, 1fr); padding: 20px 16px; }
   .icons, .clock { display: none; }
