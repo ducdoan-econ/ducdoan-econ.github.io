@@ -11,7 +11,7 @@ layout: default
 
 I am a Master's student in Economics at
 [Institut Polytechnique de Paris](https://www.ip-paris.fr/) (École Polytechnique, ENSAE, HEC Paris).
-My interests are in development economics, political economy, and labor economics.
+I work in applied economics, including political economy, labor, education, and development economics.
 
 From 2024 to 2026, I worked as research assistant to Profs.
 [Quoc-Anh Do](https://quocanhdo.github.io/) (Monash) and
