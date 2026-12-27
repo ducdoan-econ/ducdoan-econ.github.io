@@ -7,7 +7,7 @@ layout: default
   <p class="epigraph-source">— Socrates</p>
 </blockquote>
 
-## Welcome to my website! {#about}
+## Welcome to my website!
 
 I am a Master's student in Economics at
 [Institut Polytechnique de Paris](https://www.ip-paris.fr/) (École Polytechnique, ENSAE, HEC Paris).
