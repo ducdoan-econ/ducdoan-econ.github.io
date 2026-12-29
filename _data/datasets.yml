@@ -1,0 +1,526 @@
+# Datasets page (/datasets/), grouped into sections.
+# Dataset fields: title, url (public information page), provider, coverage, access (label), level (open | register | request;
+# picks the badge colour), description (adds the "Description" toggle), and optionally
+# figure (file name in images/datasets/, without .webp, 1520 px wide), its height in px, alt and note (text under the figure).
+
+- section: Vietnam
+  id: vietnam
+  datasets:
+    - title: Vietnam Household Living Standards Survey (VHLSS)
+      url: https://vhlss.netlify.app/
+      provider: National Statistics Office of Vietnam (NSO)
+      coverage: 1993, 1998, and every two years from 2002
+      access: On request from the NSO
+      level: request
+      description: >
+        The main household survey of Vietnam. It covers demographics, education, health, employment, income,
+        expenditure, housing, durable goods, and participation in poverty programs, with a commune questionnaire on
+        local infrastructure. The first two rounds (1993 and 1998) are the Vietnam Living Standards Surveys.
+        Brian McCaig keeps very useful <a href="https://sites.google.com/site/briandmccaig/notes-on-vhlsss">notes on the VHLSS</a>.
+    - title: Vietnam Enterprise Census
+      url: https://www.nso.gov.vn/en/enterprises/publication/
+      provider: National Statistics Office of Vietnam (NSO)
+      coverage: Annual since 2000
+      access: On request from the NSO
+      level: request
+      description: >
+        Annual firm-level data on registered enterprises in Vietnam, also known as the Vietnam Enterprise Survey (VES).
+        It records ownership, industry, location, employment, wages, assets, revenue, and profits, and is the main
+        source for research on firms, productivity, and foreign investment.
+    - title: Vietnam Economic Census
+      url: https://www.nso.gov.vn/en/
+      provider: National Statistics Office of Vietnam (NSO)
+      coverage: 2007, 2021
+      access: On request from the NSO
+      level: request
+      description: >
+        A census of all economic units, beyond registered firms: enterprises, household businesses, public
+        administration and service units, associations, and religious establishments.
+    - title: Vietnam Access to Resources Household Survey (VARHS)
+      url: https://www.wider.unu.edu/database/viet-nam-data
+      provider: UNU-WIDER, University of Copenhagen, and Vietnamese partners
+      coverage: Every two years, 2008–2016 (panel)
+      access: Free download
+      level: open
+      description: >
+        A panel of rural households followed over time. It is especially rich on land, agricultural production,
+        credit, shocks, social capital, and access to markets and institutions.
+    - title: Vietnam Labour Force Survey (LFS)
+      url: https://www.nso.gov.vn/en/default/2025/03/report-on-labour-force-survey-2023/
+      provider: National Statistics Office of Vietnam (NSO)
+      coverage: Annual, 2010–2023
+      access: On request from the NSO
+      level: request
+      description: >
+        A nationwide survey of individuals on employment, unemployment, occupation, industry, hours, wages, contracts,
+        and social insurance. Its size allows analysis by province and by detailed occupation.
+      figure: vn-leaving-farm
+      height: 912
+      alt: Line chart of the share of employed Vietnamese working in agriculture by age, 2011 to 2023. The share falls at every age; at age 30 it drops from about 39 to 18 percent.
+      note: In 2011, about 39% of employed 30-year-olds worked in agriculture; in 2023, only 18% did. Weighted by survey weights; years without usable weights are left out.
+    - title: Vietnam Population and Housing Census
+      url: https://international.ipums.org/international-action/sample_details/country/vn
+      provider: NSO; harmonized samples by IPUMS International
+      coverage: 1989, 1999, 2009, 2019
+      access: Free with registration (IPUMS)
+      level: register
+      description: >
+        Large census samples with age, sex, education, ethnicity, religion, migration, fertility, work, and housing.
+        IPUMS harmonizes variables and geographic units across the census years.
+      figure: vn-missing-men
+      height: 912
+      alt: Line chart of men per 100 women by age in the 1989 and 2019 censuses. In 1989 the ratio falls to about 80 for much of adulthood; in 2019 it is about 110 among children.
+      note: In 1989, the generations that lived through the wars count far fewer men than women. In 2019, the imbalance reverses among children, consistent with son preference. Longer female life expectancy, emigration, and the way soldiers are counted also play a role.
+    - title: Vietnam Demographic and Health Survey (DHS)
+      url: https://dhsprogram.com/countries/Country-Main.cfm?ctry_id=56&c=Vietnam
+      provider: The DHS Program
+      coverage: 1997, 2002, 2005 (AIDS Indicator Survey)
+      access: Free with registration and approval
+      level: register
+      description: >
+        Nationally representative data on fertility, family planning, maternal and child health, and HIV/AIDS knowledge,
+        with full birth histories.
+    - title: Vietnam Multiple Indicator Cluster Survey (MICS)
+      url: https://mics.unicef.org/surveys
+      provider: UNICEF and the NSO
+      coverage: 2000, 2006, 2011, 2014, 2020–21
+      access: Free with registration
+      level: register
+      description: >
+        Household survey on the well-being of women and children: health, nutrition, early childhood development,
+        education, child labor, child discipline, and domestic violence attitudes.
+    - title: Vietnam SME Survey (UNU-WIDER)
+      url: https://www.wider.unu.edu/database/viet-nam-sme-database
+      provider: UNU-WIDER, University of Copenhagen, CIEM, and ILSSA
+      coverage: Every two years, 2005–2015
+      access: Free download
+      level: open
+      description: >
+        Small and medium manufacturing enterprises, both formal and informal, with modules on economic accounts, owners,
+        and employees. Useful for research on informality, bribes, credit, and linked employer–employee questions.
+    - title: World Bank Enterprise Surveys, Vietnam
+      url: https://microdata.worldbank.org/index.php/catalog/6477
+      provider: World Bank
+      coverage: 2005, 2009, 2015, 2023
+      access: Free with registration
+      level: register
+      description: >
+        Representative surveys of registered private firms on the business environment: finance, corruption,
+        infrastructure, competition, innovation, and performance. Comparable across more than 150 countries.
+    - title: Vietnam Time Use Survey
+      url: https://microdata.worldbank.org/catalog/5844
+      provider: World Bank and the NSO
+      coverage: "2022"
+      access: Free with registration
+      level: register
+      description: >
+        24-hour diaries of 6,001 people aged 15 to 64, recording the main and secondary activity, the place, the people
+        present, and whether the activity earned money. Designed to measure gender gaps in paid and unpaid work.
+      figure: vn-time-use
+      height: 950
+      alt: Area charts of what Vietnamese men and women do over 24 hours. Women spend far more of the day on housework and care, men more on paid work and leisure.
+      note: The noon rest and the evening housework peak are easy to see. Women average 4.2 hours a day of housework and care, men 1.4.
+    - title: Vietnam Shapefiles (GADM)
+      url: https://gadm.org/download_country.html
+      provider: GADM
+      coverage: Country, province, district, and commune boundaries (version 4.1)
+      access: Free download for academic use
+      level: open
+      description: >
+        Administrative boundaries for mapping and spatial analysis. They predate the 2025 merger of provinces, which
+        makes them convenient for older survey data.
+    - title: Thailand Vietnam Socio Economic Panel (TVSEP)
+      url: https://www.tvsep.de/en/
+      provider: Leibniz University Hannover
+      coverage: 2007–2024 (panel)
+      access: Free on request (data request form)
+      level: request
+      description: >
+        A long-running panel of rural households in Thailand and Vietnam, focused on vulnerability to poverty: shocks,
+        risk attitudes, migration, agriculture, borrowing, and consumption, plus village questionnaires.
+    - title: High School Graduation Exam Scores
+      url: https://tuoitre.vn/xem-diem-thi.html
+      provider: Ministry of Education and Training; compiled from public results
+      coverage: 2016–2025
+      access: Public lookup by candidate number; no official bulk file
+      level: request
+      description: >
+        Scores by subject for every candidate in the national exam that decides graduation and most university
+        admissions, with the province of the exam. About one million students take it each year.
+      figure: vn-exam-scores
+      height: 777
+      alt: Histograms of 2024 exam scores in mathematics, literature, and English. Literature is concentrated near 8, while English has two humps, near 5 and near 8.
+      note: "English has two humps: one national exam, but two groups of students with very different access to English."
+    - title: Vietnam Input–Output Tables
+      url: https://data.adb.org/node/843
+      provider: Asian Development Bank
+      coverage: 2000, 2007–2022
+      access: Free download
+      level: open
+      description: >
+        Flows of goods and services between sectors of the Vietnamese economy, for studying supply chains, trade in
+        value added, and how sectoral shocks spread.
+
+- section: China
+  id: china
+  datasets:
+    - title: China Biographical Database (CBDB)
+      url: https://cbdb.hsites.harvard.edu/
+      provider: Harvard University, Academia Sinica, and Peking University
+      coverage: Mainly 7th–19th centuries; more than 650,000 people
+      access: Free download
+      level: open
+      description: >
+        A relational database of historical figures with their kinship, social associations, offices, examinations,
+        addresses, and writings. Built for network, spatial, and prosopographical analysis.
+      figure: cn-song-network
+      height: 1352
+      alt: Network graph of 2,551 people of the Song dynasty, coloured by period, with Zhu Xi, Su Shi, Wang Anshi, and other major figures labelled.
+      note: Each dot is a person and each line a recorded tie. Northern Song reformers and their rivals (blue) sit below, the Neo-Confucians around Zhu Xi (orange) above. People with fewer than three ties are left out.
+    - title: Buddhist Geographic Information System (BGIS)
+      url: https://geodata.lib.arizona.edu/catalog/uarizona-china-buddhisttemplelocations-2006
+      provider: Jiang Wu, University of Arizona
+      coverage: "2006"
+      access: Free download
+      level: open
+      description: >
+        Names, types, and coordinates of Buddhist temples and organizations in China, digitized from a 2006 national
+        directory.
+      figure: cn-buddhist-temples
+      height: 1178
+      alt: Map of 18,938 Buddhist sites in China, dense along the southeast coast and in Jiangxi and sparse in the north.
+      note: Temples cluster in Fujian, Zhejiang, Jiangxi, and the lower Yangzi. The source directory covers some regions, such as Tibet, only partially.
+    - title: China's Corruption Investigations Dataset (CCID)
+      url: https://doi.org/10.7910/DVN/9QZRAD
+      provider: Yuhua Wang, Harvard University
+      coverage: 2011–2016
+      access: Free download
+      level: open
+      description: >
+        Almost 20,000 officials investigated during the anti-corruption campaign, with position, locality, rank, and
+        reason for investigation, collected from Tencent's public database.
+    - title: Tigers Corruption Dataset
+      url: https://doi.org/10.1016/j.ejpoleco.2024.102559
+      provider: Li Yang, Branko Milanovic, and Yaoqi Lin
+      coverage: 2012–2021
+      access: Free download with the article
+      level: open
+      description: >
+        Senior Chinese officials convicted of corruption, with their careers, characteristics, and the amounts involved.
+        It accompanies "Anti-corruption campaign in China: An empirical investigation".
+    - title: China Elite Politician Database
+      url: https://chinadatalab.ucsd.edu/resources/ccp-elites-database/
+      provider: Victor Shih and coauthors, UC San Diego
+      coverage: Central Committee members and other senior leaders
+      access: Free download
+      level: open
+      description: >
+        Biographies and full career histories of the Chinese political elite, used to study factions, promotion, and
+        political selection.
+    - title: China Family Panel Studies (CFPS)
+      url: https://www.isss.pku.edu.cn/cfps/en/
+      provider: Institute of Social Science Survey, Peking University
+      coverage: Every two years, 2010–2022 (panel)
+      access: Free with registration
+      level: register
+      description: >
+        A nationally representative panel of individuals, families, and communities covering income, education, health,
+        family relations, migration, and subjective attitudes.
+    - title: China Government Employee Database–Qing, Jinshenlu (CGED-Q JSL)
+      url: https://doi.org/10.14711/dataset/E9GKRS
+      provider: Lee-Campbell Group, HKUST
+      coverage: 1760–1798, 1850–1864, and 1900–1912
+      access: Free download
+      level: open
+      description: >
+        Quarterly rosters of Qing dynasty officials with name, post, origin, ethnicity, and examination degree. They
+        allow careers to be followed over time in the last 150 years of imperial rule.
+    - title: China Historical Geographic Information System (CHGIS)
+      url: https://dataverse.harvard.edu/dataverse/chgis_v4
+      provider: Harvard Yenching Institute and Fudan University
+      coverage: 221 BCE–1911 (version 4)
+      access: Free download for academic use
+      level: open
+      description: >
+        Historical administrative units of China as points and polygons, with the years in which each unit existed.
+        The standard base layer for linking historical data to places.
+    - title: China in Time and Space (CITAS)
+      url: https://geodiscovery.uwm.edu/catalog/sde-columbia-chgis_v4_citas90_cnty_pgn_gbk_stats
+      provider: CITAS, CIESIN, and CHGIS
+      coverage: 1990 census
+      access: Free download
+      level: open
+      description: >
+        County, prefecture, and province boundaries joined to 1990 census variables on population, sex, and
+        urban or rural residence.
+    - title: China Multi-Generational Panel Dataset (CMGPD)
+      url: https://doi.org/10.3886/ICPSR27063
+      provider: Lee-Campbell Group; distributed by ICPSR
+      coverage: Liaoning, 1749–1909; Shuangcheng, 1866–1913
+      access: Free with registration (ICPSR)
+      level: register
+      description: >
+        Household registers from northeast China linked across generations: births, marriages, deaths, household
+        structure, and official positions. The Shuangcheng part (<a href="https://www.icpsr.umich.edu/web/ICPSR/studies/35292">ICPSR 35292</a>)
+        adds landholding.
+    - title: Chinese General Social Survey (CGSS)
+      url: http://cgss.ruc.edu.cn/English/Home.htm
+      provider: Renmin University of China
+      coverage: Repeated cross-sections since 2003; I use 2021
+      access: Free with registration
+      level: register
+      description: >
+        The first nationwide continuous social survey in mainland China, with questions on work, family, social
+        attitudes, trust, religion, and well-being.
+    - title: Chinese Organizational History Dataset
+      url: https://doi.org/10.7910/DVN/8NAGSS
+      provider: Hao Chen, Saul Wilson, Changxin Patrick Xu, Cheng Cheng, and Yuhua Wang
+      coverage: National and provincial leaders; local leaders in Shanxi
+      access: Free download
+      level: open
+      description: >
+        Personnel records from the official Organizational Histories of the Chinese Communist Party, with each post and
+        the months in which a person took it up and left it.
+    - title: China County and City Population, 1999
+      url: https://chgis.fas.harvard.edu/
+      provider: Harvard University Committee on the Environment; distributed by CHGIS
+      coverage: "1999"
+      access: Free download
+      level: open
+      description: >
+        Population of 2,357 counties, cities, and urban districts, with 1999 Guobiao codes that merge with
+        administrative maps.
+    - title: China Visits
+      url: https://doi.org/10.1007/s11558-022-09459-z
+      provider: Yu Wang and Randall W. Stone
+      coverage: 1998–2020
+      access: Free download with the article
+      level: open
+      description: >
+        Foreign visits by Chinese presidents and premiers, with dates, countries, and multilateral meetings.
+      figure: cn-leader-visits
+      height: 777
+      alt: World map with arcs from Beijing to the countries visited by Chinese presidents and premiers. Russia is the most visited.
+      note: Russia is the most visited country (22 trips), followed by Kazakhstan and Germany. Each arc links Beijing to a capital city; thicker means more visits.
+    - title: Battles of Imperial China
+      url: https://chinawarfare.pages.dev/
+      provider: Warfare of Imperial China project
+      coverage: Antiquity–1911; 3,735 battles
+      access: Free download for non-commercial use
+      level: open
+      description: >
+        Battles geocoded from a two-volume chronology of wars in Chinese history (中国历代战争年表), with date, era, location, and a
+        confidence rating for the coordinates.
+      figure: cn-battles
+      height: 895
+      alt: Scatter plot of battles by year and latitude. The average latitude stays near 35 degrees north until about 1100, then moves south.
+      note: For almost two thousand years the typical battle was fought on the northern plains. The front then moved south with the Mongol conquest, the fall of the Ming, and the Taiping war.
+    - title: Comprehensive Catalogue of Chinese Genealogies (CCCG)
+      url: https://yuhuawang.scholars.harvard.edu/data
+      provider: Yuhua Wang, Harvard University
+      coverage: 1005–2007
+      access: Free download
+      level: open
+      description: >
+        More than 46,000 geocoded genealogy books, with surname, year of compilation, and, for many clans, their place of
+        origin and year of migration. Often used to measure the strength of clans.
+      figure: cn-clan-migrations
+      height: 1183
+      alt: Six maps of clan migrations in China by dynasty, from the Tang to the Qing, with lines from each clan's origin to its destination.
+      note: The maps show the flight from the north under the Song, the movement from Jiangxi to Hunan and on to Sichuan, and the crossing to Taiwan under the Qing. Only clans that left a genealogy appear.
+
+- section: Expectations
+  id: expectations
+  datasets:
+    - title: Survey of Consumer Expectations (United States)
+      url: https://www.newyorkfed.org/microeconomics/sce
+      provider: Federal Reserve Bank of New York
+      coverage: Monthly since June 2013
+      access: Free download
+      level: open
+      description: >
+        A rotating panel of about 1,300 household heads on expected inflation, earnings, job loss, job finding, spending,
+        and credit. Many questions ask for full probability distributions.
+      figure: exp-us-inflation
+      height: 859
+      alt: Line and band chart of one-year-ahead inflation expectations of US consumers from 2013 to 2026, peaking in June 2022 with a very wide band.
+      note: "People living in the same economy disagree a lot: in June 2022, a quarter expected less than 3.5% inflation and another quarter more than 10%. Source: Survey of Consumer Expectations, © 2013–2026 Federal Reserve Bank of New York (FRBNY)."
+    - title: Consumer Expectations Survey (Euro area)
+      url: https://www.ecb.europa.eu/stats/ecb_surveys/consumer_exp_survey/html/index.en.html
+      provider: European Central Bank
+      coverage: Since 2020
+      access: Free download for non-commercial use
+      level: open
+      description: >
+        A monthly online panel in euro area countries on inflation, income, consumption, labor markets, housing, and
+        finance. Anonymized microdata are updated every quarter.
+    - title: Canadian Survey of Consumer Expectations
+      url: https://www.bankofcanada.ca/publications/canadian-survey-of-consumer-expectations/
+      provider: Bank of Canada
+      coverage: Quarterly since late 2014
+      access: Free download of published results
+      level: open
+      description: >
+        A quarterly survey of Canadian households on inflation, the labor market, and household finances, modelled on the
+        New York Fed survey.
+
+- section: World
+  id: world
+  datasets:
+    - title: Asian Barometer Survey (ABS)
+      url: https://www.asianbarometer.org/
+      provider: National Taiwan University
+      coverage: Six waves since 2001; I use waves 3–6
+      access: Free on application
+      level: request
+      description: >
+        Comparable surveys across East and Southeast Asia on political values, trust in institutions, democracy,
+        governance, social capital, and views of the great powers.
+    - title: World Abortion Data
+      url: https://www.johnstonsarchive.net/policy/abortion/
+      provider: Johnston's Archive
+      coverage: About 140 countries and 330 regions; years vary
+      access: Free online tables
+      level: open
+      description: >
+        Reported and estimated abortions, live births, and abortion rates and ratios, compiled from official sources.
+        Reporting quality differs a lot between countries.
+    - title: Ethnicity of Refugees (ER)
+      url: https://icr.ethz.ch/data/epr/er/
+      provider: International Conflict Research, ETH Zurich
+      coverage: Since 1975 (2021 version)
+      access: Free download
+      level: open
+      description: >
+        The ethnic composition of refugee groups by origin and host country, which links to the Ethnic Power Relations
+        data on political exclusion and conflict.
+    - title: Ethnographic Atlas (Murdock)
+      url: https://github.com/D-PLACE/dplace-dataset-ea
+      provider: George P. Murdock; digital version by D-PLACE
+      coverage: About 1,290 societies before industrialization
+      access: Free download
+      level: open
+      description: >
+        Coded cultural practices such as subsistence, marriage, kinship, inheritance, and political organization. The
+        classic source for research on the deep roots of economic behavior.
+    - title: Geo-referencing of Ethnic Groups (GREG)
+      url: https://icr.ethz.ch/data/greg/
+      provider: Nils Weidmann, Jan Ketil Rød, and Lars-Erik Cederman, ETH Zurich
+      coverage: 1960s
+      access: Free download
+      level: open
+      description: >
+        Polygons of the settlement areas of ethnic groups worldwide, digitized from the Soviet Atlas Narodov Mira.
+      figure: world-ethnic-groups
+      height: 734
+      alt: World map of the settlement areas of 913 ethnic groups, without country borders.
+      note: Colors only separate neighboring groups and have no other meaning. The groups and their areas follow Soviet ethnography of the 1960s, not the present.
+    - title: Gridded Population of the World (GPWv4)
+      url: https://doi.org/10.7927/H49C6VHW
+      provider: CIESIN, Columbia University; distributed by NASA
+      coverage: 2000, 2005, 2010, 2015, 2020
+      access: Free with registration (NASA Earthdata)
+      level: register
+      description: >
+        Population counts and densities on a global grid of up to 30 arc-seconds (about 1 km), based on census data.
+      figure: world-population-ridges
+      height: 1352
+      alt: Ridge-line relief of population density across Asia, with peaks over the largest cities.
+      note: Each line is a slice from west to east, and its height is population density (square-root scale).
+    - title: Informal Sector Enterprise Surveys
+      url: https://www.enterprisesurveys.org/en/data
+      provider: World Bank
+      coverage: Selected cities worldwide; years vary
+      access: Free with registration
+      level: register
+      description: >
+        Surveys of unregistered businesses, sampled by walking through city blocks. They cover owners, workers, sales,
+        finance, and reasons for not registering.
+    - title: International Social Survey Programme (ISSP)
+      url: https://issp.org/
+      provider: ISSP; distributed by GESIS
+      coverage: Annual since 1985; I use Religion IV (2018)
+      access: Free with registration (GESIS)
+      level: register
+      description: >
+        Annual cross-national surveys with a rotating topic, such as religion, inequality, family, work, or the role of
+        government.
+    - title: National Elections Database
+      url: https://www.nationalelectionsdatabase.com/
+      provider: Benjamin Marx, Vincent Pons, and Vincent Rollet
+      coverage: 1789–2023; 212 countries and territories
+      access: Free download
+      level: open
+      description: >
+        Results of 6,309 presidential and parliamentary elections, with vote or seat shares of the parties and
+        candidates.
+      figure: world-elections
+      height: 912
+      alt: Scatter plot of the seat share of the largest party in parliamentary elections since 1850, with a dense line at 100 percent between 1950 and 1990.
+      note: The orange line at the top is the age of one-party parliaments. It thins out after 1990 but does not disappear.
+    - title: Nighttime Lights
+      url: https://eogdata.mines.edu/products/vnl/
+      provider: Earth Observation Group; calibrated LRCC-DVNL series by Tang et al. (2025)
+      coverage: 1992–2022 (calibrated series)
+      access: Free download
+      level: open
+      description: >
+        Satellite measures of light at night, widely used as a proxy for local economic activity. The
+        <a href="https://doi.org/10.1038/s41597-025-05246-8">calibrated series</a> joins two generations of satellites.
+      figure: vn-night-lights
+      height: 1562
+      alt: Two maps of Vietnam at night. In 1992 only Hanoi, Ho Chi Minh City, and a few towns are lit; in 2022 the deltas and the whole coast are bright.
+      note: Thirty years of growth seen from space. Part of the increase comes from more sensitive satellites after 2013, and some light at sea is fishing boats, gas flares, or glow. The maps show the mainland only, and outlying islands are not included.
+    - title: World Values Survey (WVS) and European Values Study (EVS)
+      url: https://www.worldvaluessurvey.org/wvs.jsp
+      provider: World Values Survey Association; <a href="https://europeanvaluesstudy.eu/">EVS</a>
+      coverage: Seven waves since 1981
+      access: Free with registration
+      level: register
+      description: >
+        Comparable surveys on values and beliefs: religion, trust, family, work, politics, gender roles, and
+        life satisfaction, in more than 100 countries.
+      figure: world-religion
+      height: 895
+      alt: Chart ranking 66 countries and territories by the share of people who say religion is very important in their life, from 3 percent in China to 98 percent in Indonesia.
+      note: Vietnam (orange) is at 12%, close to Germany. World Values Survey, wave 7.
+    - title: Pew Research Center Datasets on Religion
+      url: https://www.pewresearch.org/download-datasets/
+      provider: Pew Research Center
+      coverage: Restrictions on religion 2007–2022; religious composition 2010–2020; East, South, and Southeast Asia surveys
+      access: Free with registration
+      level: register
+      description: >
+        Country-level indexes of government restrictions and social hostilities, estimates of religious composition, and
+        large surveys on religion in Asian societies, including Vietnam.
+    - title: Manifesto Project
+      url: https://manifesto-project.wzb.eu/
+      provider: WZB Berlin Social Science Center
+      coverage: Since 1945; more than 50 countries
+      access: Free with registration
+      level: register
+      description: >
+        Party election programs coded sentence by sentence into policy categories, with the original texts available as a
+        corpus for text analysis.
+    - title: Varieties of Party Identity and Organization (V-Party)
+      url: https://www.v-dem.net/data/v-party-dataset/
+      provider: V-Dem Institute, University of Gothenburg
+      coverage: 1970–2019
+      access: Free download
+      level: open
+      description: >
+        Expert assessments of the positions and organization of political parties worldwide, including populism,
+        clientelism, and commitment to democracy.
+    - title: Jean Nicolas Database (French Rebellion)
+      url: https://doi.org/10.7910/DVN/ANQXMQ
+      provider: Victor Gay, Toulouse School of Economics
+      coverage: France, 1661–1789
+      access: Free download
+      level: open
+      description: >
+        About 8,500 rebellious events before the French Revolution, with their type, date, place, participants, and
+        violence, from the survey directed by the historian Jean Nicolas.
+      figure: world-french-rebellions
+      height: 699
+      alt: Three maps of France showing riots and rebellions in 1661 to 1714, 1715 to 1759, and 1760 to 1789, becoming denser over time.
+      note: The last period is the shortest but has the most events. Better archives for later years may explain part of the rise.

@@ -1,0 +1,20 @@
+<p class="btn-row">{% for s in site.data.datasets %}<a class="btn" href="#{{ s.id }}">{{ s.section }} ({{ s.datasets | size }})</a>{% endfor %}</p>
+{% for s in site.data.datasets %}
+<h2 class="section-title" id="{{ s.id }}">{{ s.section }}</h2>
+<ul class="entries">
+  {% for d in s.datasets %}
+  <li>
+    <h4><a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.title }}</a></h4>
+    <p class="meta">{{ d.provider }}</p>
+    <p class="meta">{{ d.coverage }}</p>
+    <p class="meta access access-{{ d.level }}"><b>Access:</b> {{ d.access }}</p>
+    <details class="abstract"><summary>Description</summary><p>{{ d.description | strip }}</p></details>
+    {% if d.figure %}{% assign src = "/images/datasets/" | append: d.figure | append: ".webp" | relative_url %}
+    <figure class="data-figure">
+      <a href="{{ src }}" target="_blank" rel="noopener"><img src="{{ src }}" alt="{{ d.alt | escape }}" width="1520" height="{{ d.height }}" loading="lazy" decoding="async"></a>
+      <figcaption>{{ d.note }}</figcaption>
+    </figure>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

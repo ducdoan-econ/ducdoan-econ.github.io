@@ -243,6 +243,16 @@ a:hover { text-decoration-thickness: 2px; }
   &[open] summary::before { content: "[-] "; }
   p { margin: 6px 0 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--chrome); font-size: 15px; }
 }
+// Datasets page: the coloured square shows how open the data are
+.access::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 6px; border: 1px solid var(--ink); }
+.access-open::before { background: #3c9a5f; }
+.access-register::before { background: #f3c04b; }
+.access-request::before { background: #d1642a; }
+.data-figure {
+  margin: 14px 0 4px;
+  img { @include sunken; display: block; width: 100%; height: auto; }
+  figcaption { margin-top: 6px; color: var(--muted); font-size: 14px; }
+}
 .cv-table {
   display: grid;
   grid-template-columns: 116px minmax(0, 1fr);
