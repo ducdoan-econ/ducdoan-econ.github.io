@@ -6,6 +6,6 @@ window: C:\DATASETS
 permalink: /datasets/
 ---
 
-These are datasets that I use or have worked with.
+Here I would like to share datasets that I use or have worked with.
 
 {% include datasets.html %}
