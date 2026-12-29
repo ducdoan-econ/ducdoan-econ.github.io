@@ -1,7 +1,7 @@
 # Datasets page (/datasets/), grouped into sections.
 # Dataset fields: title, url (public information page), provider, coverage, access (label), level (open | register | request;
 # picks the badge colour), description (adds the "Description" toggle), and optionally
-# figure (file name in images/datasets/, without .webp, 1520 px wide), its height in px, alt and note (text under the figure).
+# figure (file name in images/datasets/, without .webp, 1520 px wide), figure_title (label of its toggle), height in px, alt and note (text under the figure).
 
 - section: Vietnam
   id: vietnam
@@ -55,6 +55,7 @@
         A nationwide survey of individuals on employment, unemployment, occupation, industry, hours, wages, contracts,
         and social insurance. Its size allows analysis by province and by detailed occupation.
       figure: vn-leaving-farm
+      figure_title: "A generation leaves the farm"
       height: 912
       alt: Line chart of the share of employed Vietnamese working in agriculture by age, 2011 to 2023. The share falls at every age; at age 30 it drops from about 39 to 18 percent.
       note: In 2011, about 39% of employed 30-year-olds worked in agriculture; in 2023, only 18% did. Weighted by survey weights; years without usable weights are left out.
@@ -68,6 +69,7 @@
         Large census samples with age, sex, education, ethnicity, religion, migration, fertility, work, and housing.
         IPUMS harmonizes variables and geographic units across the census years.
       figure: vn-missing-men
+      figure_title: "The missing men"
       height: 912
       alt: Line chart of men per 100 women by age in the 1989 and 2019 censuses. In 1989 the ratio falls to about 80 for much of adulthood; in 2019 it is about 110 among children.
       note: In 1989, the generations that lived through the wars count far fewer men than women. In 2019, the imbalance reverses among children, consistent with son preference. Longer female life expectancy, emigration, and the way soldiers are counted also play a role.
@@ -117,6 +119,7 @@
         24-hour diaries of 6,001 people aged 15 to 64, recording the main and secondary activity, the place, the people
         present, and whether the activity earned money. Designed to measure gender gaps in paid and unpaid work.
       figure: vn-time-use
+      figure_title: "24 hours in Vietnam"
       height: 950
       alt: Area charts of what Vietnamese men and women do over 24 hours. Women spend far more of the day on housework and care, men more on paid work and leisure.
       note: The noon rest and the evening housework peak are easy to see. Women average 4.2 hours a day of housework and care, men 1.4.
@@ -148,6 +151,7 @@
         Scores by subject for every candidate in the national exam that decides graduation and most university
         admissions, with the province of the exam. About one million students take it each year.
       figure: vn-exam-scores
+      figure_title: "One million teenagers, three very different exams"
       height: 777
       alt: Histograms of 2024 exam scores in mathematics, literature, and English. Literature is concentrated near 8, while English has two humps, near 5 and near 8.
       note: "English has two humps: one national exam, but two groups of students with very different access to English."
@@ -174,6 +178,7 @@
         A relational database of historical figures with their kinship, social associations, offices, examinations,
         addresses, and writings. Built for network, spatial, and prosopographical analysis.
       figure: cn-song-network
+      figure_title: "The social network of the Song dynasty"
       height: 1352
       alt: Network graph of 2,551 people of the Song dynasty, coloured by period, with Zhu Xi, Su Shi, Wang Anshi, and other major figures labelled.
       note: Each dot is a person and each line a recorded tie. Northern Song reformers and their rivals (blue) sit below, the Neo-Confucians around Zhu Xi (orange) above. People with fewer than three ties are left out.
@@ -187,6 +192,7 @@
         Names, types, and coordinates of Buddhist temples and organizations in China, digitized from a 2006 national
         directory.
       figure: cn-buddhist-temples
+      figure_title: "A nation of temples"
       height: 1178
       alt: Map of 18,938 Buddhist sites in China, dense along the southeast coast and in Jiangxi and sparse in the north.
       note: Temples cluster in Fujian, Zhejiang, Jiangxi, and the lower Yangzi. The source directory covers some regions, such as Tibet, only partially.
@@ -299,6 +305,7 @@
       description: >
         Foreign visits by Chinese presidents and premiers, with dates, countries, and multilateral meetings.
       figure: cn-leader-visits
+      figure_title: "Where China's leaders fly"
       height: 777
       alt: World map with arcs from Beijing to the countries visited by Chinese presidents and premiers. Russia is the most visited.
       note: Russia is the most visited country (22 trips), followed by Kazakhstan and Germany. Each arc links Beijing to a capital city; thicker means more visits.
@@ -312,6 +319,7 @@
         Battles geocoded from a two-volume chronology of wars in Chinese history (中国历代战争年表), with date, era, location, and a
         confidence rating for the coordinates.
       figure: cn-battles
+      figure_title: "After 1100, war in China moved south"
       height: 895
       alt: Scatter plot of battles by year and latitude. The average latitude stays near 35 degrees north until about 1100, then moves south.
       note: For almost two thousand years the typical battle was fought on the northern plains. The front then moved south with the Mongol conquest, the fall of the Ming, and the Taiping war.
@@ -325,6 +333,7 @@
         More than 46,000 geocoded genealogy books, with surname, year of compilation, and, for many clans, their place of
         origin and year of migration. Often used to measure the strength of clans.
       figure: cn-clan-migrations
+      figure_title: "Thirteen centuries of clans on the move"
       height: 1183
       alt: Six maps of clan migrations in China by dynasty, from the Tang to the Qing, with lines from each clan's origin to its destination.
       note: The maps show the flight from the north under the Song, the movement from Jiangxi to Hunan and on to Sichuan, and the crossing to Taiwan under the Qing. Only clans that left a genealogy appear.
@@ -342,6 +351,7 @@
         A rotating panel of about 1,300 household heads on expected inflation, earnings, job loss, job finding, spending,
         and credit. Many questions ask for full probability distributions.
       figure: exp-us-inflation
+      figure_title: "Same country, different inflation"
       height: 859
       alt: Line and band chart of one-year-ahead inflation expectations of US consumers from 2013 to 2026, peaking in June 2022 with a very wide band.
       note: "People living in the same economy disagree a lot: in June 2022, a quarter expected less than 3.5% inflation and another quarter more than 10%. Source: Survey of Consumer Expectations, © 2013–2026 Federal Reserve Bank of New York (FRBNY)."
@@ -412,6 +422,7 @@
       description: >
         Polygons of the settlement areas of ethnic groups worldwide, digitized from the Soviet Atlas Narodov Mira.
       figure: world-ethnic-groups
+      figure_title: "The world without countries"
       height: 734
       alt: World map of the settlement areas of 913 ethnic groups, without country borders.
       note: Colors only separate neighboring groups and have no other meaning. The groups and their areas follow Soviet ethnography of the 1960s, not the present.
@@ -424,6 +435,7 @@
       description: >
         Population counts and densities on a global grid of up to 30 arc-seconds (about 1 km), based on census data.
       figure: world-population-ridges
+      figure_title: "More than half of humanity, as a landscape"
       height: 1352
       alt: Ridge-line relief of population density across Asia, with peaks over the largest cities.
       note: Each line is a slice from west to east, and its height is population density (square-root scale).
@@ -455,6 +467,7 @@
         Results of 6,309 presidential and parliamentary elections, with vote or seat shares of the parties and
         candidates.
       figure: world-elections
+      figure_title: "Elections with only one winner"
       height: 912
       alt: Scatter plot of the seat share of the largest party in parliamentary elections since 1850, with a dense line at 100 percent between 1950 and 1990.
       note: The orange line at the top is the age of one-party parliaments. It thins out after 1990 but does not disappear.
@@ -468,6 +481,7 @@
         Satellite measures of light at night, widely used as a proxy for local economic activity. The
         <a href="https://doi.org/10.1038/s41597-025-05246-8">calibrated series</a> joins two generations of satellites.
       figure: vn-night-lights
+      figure_title: "Vietnam switches on"
       height: 1562
       alt: Two maps of Vietnam at night. In 1992 only Hanoi, Ho Chi Minh City, and a few towns are lit; in 2022 the deltas and the whole coast are bright.
       note: Thirty years of growth seen from space. Part of the increase comes from more sensitive satellites after 2013, and some light at sea is fishing boats, gas flares, or glow. The maps show the mainland only, and outlying islands are not included.
@@ -481,6 +495,7 @@
         Comparable surveys on values and beliefs: religion, trust, family, work, politics, gender roles, and
         life satisfaction, in more than 100 countries.
       figure: world-religion
+      figure_title: "From 3% to 98%: how much religion matters"
       height: 895
       alt: Chart ranking 66 countries and territories by the share of people who say religion is very important in their life, from 3 percent in China to 98 percent in Indonesia.
       note: Vietnam (orange) is at 12%, close to Germany. World Values Survey, wave 7.
@@ -521,6 +536,7 @@
         About 8,500 rebellious events before the French Revolution, with their type, date, place, participants, and
         violence, from the survey directed by the historian Jean Nicolas.
       figure: world-french-rebellions
+      figure_title: "The long fuse of the French Revolution"
       height: 699
       alt: Three maps of France showing riots and rebellions in 1661 to 1714, 1715 to 1759, and 1760 to 1789, becoming denser over time.
       note: The last period is the shortest but has the most events. Better archives for later years may explain part of the rise.

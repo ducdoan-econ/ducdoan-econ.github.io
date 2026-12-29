@@ -249,7 +249,7 @@ a:hover { text-decoration-thickness: 2px; }
 .access-register::before { background: #f3c04b; }
 .access-request::before { background: #d1642a; }
 .data-figure {
-  margin: 14px 0 4px;
+  margin: 8px 0 4px;
   img { @include sunken; display: block; width: 100%; height: auto; }
   figcaption { margin-top: 6px; color: var(--muted); font-size: 14px; }
 }

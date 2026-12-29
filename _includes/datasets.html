@@ -10,10 +10,11 @@
     <p class="meta access access-{{ d.level }}"><b>Access:</b> {{ d.access }}</p>
     <details class="abstract"><summary>Description</summary><p>{{ d.description | strip }}</p></details>
     {% if d.figure %}{% assign src = "/images/datasets/" | append: d.figure | append: ".webp" | relative_url %}
+    <details class="abstract"><summary>Figure: {{ d.figure_title }}</summary>
     <figure class="data-figure">
       <a href="{{ src }}" target="_blank" rel="noopener"><img src="{{ src }}" alt="{{ d.alt | escape }}" width="1520" height="{{ d.height }}" loading="lazy" decoding="async"></a>
       <figcaption>{{ d.note }}</figcaption>
-    </figure>{% endif %}
+    </figure></details>{% endif %}
   </li>
   {% endfor %}
 </ul>
