@@ -1,4 +1,4 @@
-<p class="btn-row">{% for s in site.data.datasets %}<a class="btn" href="#{{ s.id }}">{{ s.section }} ({{ s.datasets | size }})</a>{% endfor %}</p>
+<p class="btn-row">{% for s in site.data.datasets %}<a class="btn" href="#{{ s.id }}">{{ s.section }}</a>{% endfor %}</p>
 {% for s in site.data.datasets %}
 <h2 class="section-title" id="{{ s.id }}">{{ s.section }}</h2>
 <ul class="entries">
