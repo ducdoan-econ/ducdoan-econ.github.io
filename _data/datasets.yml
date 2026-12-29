@@ -338,6 +338,24 @@
       alt: Six maps of clan migrations in China by dynasty, from the Tang to the Qing, with lines from each clan's origin to its destination.
       note: The maps show the flight from the north under the Song, the movement from Jiangxi to Hunan and on to Sichuan, and the crossing to Taiwan under the Qing. Only clans that left a genealogy appear.
 
+- section: France
+  id: france
+  datasets:
+    - title: Jean Nicolas Database (French Rebellion)
+      url: https://doi.org/10.7910/DVN/ANQXMQ
+      provider: Victor Gay, Toulouse School of Economics
+      coverage: France, 1661–1789
+      access: Free download
+      level: open
+      description: >
+        About 8,500 rebellious events before the French Revolution, with their type, date, place, participants, and
+        violence, from the survey directed by the historian Jean Nicolas.
+      figure: world-french-rebellions
+      figure_title: "The long fuse of the French Revolution"
+      height: 699
+      alt: Three maps of France showing riots and rebellions in 1661 to 1714, 1715 to 1759, and 1760 to 1789, becoming denser over time.
+      note: The last period is the shortest but has the most events. Better archives for later years may explain part of the rise.
+
 - section: Expectations
   id: expectations
   datasets:
@@ -526,17 +544,3 @@
       description: >
         Expert assessments of the positions and organization of political parties worldwide, including populism,
         clientelism, and commitment to democracy.
-    - title: Jean Nicolas Database (French Rebellion)
-      url: https://doi.org/10.7910/DVN/ANQXMQ
-      provider: Victor Gay, Toulouse School of Economics
-      coverage: France, 1661–1789
-      access: Free download
-      level: open
-      description: >
-        About 8,500 rebellious events before the French Revolution, with their type, date, place, participants, and
-        violence, from the survey directed by the historian Jean Nicolas.
-      figure: world-french-rebellions
-      figure_title: "The long fuse of the French Revolution"
-      height: 699
-      alt: Three maps of France showing riots and rebellions in 1661 to 1714, 1715 to 1759, and 1760 to 1789, becoming denser over time.
-      note: The last period is the shortest but has the most events. Better archives for later years may explain part of the rise.
